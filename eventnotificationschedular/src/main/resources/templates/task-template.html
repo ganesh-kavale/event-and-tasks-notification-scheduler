@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <style>
+        .container {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 12px;
+        }
+        h2 {
+            color: #2e6da4;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th {
+            background-color: #2e6da4;
+            color: white;
+            padding: 8px;
+            text-align: left;
+        }
+        td {
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>📌 Pending Tasks Summary</h2>
+    <p>Here are the tasks scheduled before now:</p>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Task Name</th>
+            <th>Description</th>
+            <th>Scheduled Time</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="task : ${tasks}">
+            <td th:text="${task.taskName}">Task</td>
+            <td th:text="${task.description}">Description</td>
+            <td th:text="${task.scheduledTime}">2025-09-01 10:00</td>
+        </tr>
+        </tbody>
+    </table>
+
+    <p style="margin-top:20px;">– Team Scheduler</p>
+</div>
+</body>
+</html>

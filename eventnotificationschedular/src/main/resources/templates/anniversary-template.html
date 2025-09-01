@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <style>
+        .container {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .title {
+            color: #2e6da4;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        .message {
+            font-size: 16px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2 class="title">🎉 Hello <span th:text="${name}">User</span>!</h2>
+    <p class="message">Wishing you a very Happy <span th:text="${event}">Event</span> 🎂🎊🎈</p>
+    <p>– Team HR</p>
+</div>
+</body>
+</html>
